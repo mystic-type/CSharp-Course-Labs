@@ -1,0 +1,11 @@
+C:\Users\Den\source\repos\LAB6\bin\Debug\LAB6.exe.config
+C:\Users\Den\source\repos\LAB6\bin\Debug\LAB6.exe
+C:\Users\Den\source\repos\LAB6\bin\Debug\LAB6.pdb
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.csproj.AssemblyReference.cache
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.csproj.SuggestedBindingRedirects.cache
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.Form1.resources
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.Properties.Resources.resources
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.csproj.GenerateResource.cache
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.csproj.CoreCompileInputs.cache
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.exe
+C:\Users\Den\source\repos\LAB6\obj\Debug\LAB6.pdb
